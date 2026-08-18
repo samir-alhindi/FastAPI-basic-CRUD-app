@@ -1,0 +1,1 @@
+Small project to learn FastAPI and SQLalchemy.
